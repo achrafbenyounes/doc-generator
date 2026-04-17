@@ -1,0 +1,33 @@
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment directories
+venv/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Package and build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Generated files
+*.zip
+*.docx
+CACHEDIR.TAG
+
+# Editor / tool files
+.claude
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
